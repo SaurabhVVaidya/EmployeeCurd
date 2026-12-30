@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+  <link rel="stylesheet" href="./style.css">
+
+<script src="./form.js"></script>
+<script src="./app.js"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Edit Employee | PeopleHub</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+
+  <body>
+    <aside class="sidebar">
+      <div class="brand"><span class="mark">P</span> PeopleHub</div>
+      <p class="navlabel">WORKSPACE</p>
+      <a class="nav" href="index.html">▦ &nbsp; Employees</a>
+      <div class="profile">
+        <b>AD</b><span>Admin User<small>Administrator</small></span>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <div>
+          <small>WORKSPACE / PEOPLE / EDIT</small>
+          <h1>Edit employee</h1>
+        </div>
+      </header>
+      <section class="formpanel">
+        <a class="back" href="index.html">← Back to employees</a>
+        <h2>Update employee information</h2>
+        <p>Make changes to this employee record.</p>
+        <form id="employeeForm">
+          <input type="hidden" id="employeeId" />
+          <div class="grid">
+            <label
+              >Full name *<input id="name" required maxlength="100" /></label
+            ><label
+              >Work email *<input
+                id="email"
+                type="email"
+                required
+                maxlength="150" /></label
+            ><label>Phone number<input id="phone" maxlength="20" /></label
+            ><label
+              >Department<select id="department">
+                <option value="">Select department</option>
+                <option>Administration</option>
+                <option>Education</option>
+                <option>Finance</option>
+                <option>Human Resources</option>
+                <option>Information Technology</option>
+                <option>Operations</option>
+                <option>Other</option>
+              </select></label
+            >
+          </div>
+          <div id="formMessage" class="message" hidden></div>
+          <div class="actions">
+            <a class="secondary" href="index.html">Cancel</a
+            ><button class="button">Save changes</button>
+          </div>
+        </form>
+      </section>
+      <footer>© 2026 PeopleHub · Employee Management System</footer>
+    </main>
+    <script src="assets/form.js"></script>
+  </body>
+</html>

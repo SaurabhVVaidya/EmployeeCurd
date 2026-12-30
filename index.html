@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="./style.css" />
+
+    <script src="./form.js"></script>
+    <script src="./app.js"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PeopleHub | Employees</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+
+  <body>
+    <aside class="sidebar">
+      <div class="brand"><span class="mark">P</span> PeopleHub</div>
+      <p class="navlabel">WORKSPACE</p>
+      <a class="nav active" href="index.html">▦ &nbsp; Employees</a>
+      <div class="profile">
+        <b>AD</b><span>Admin User<small>Administrator</small></span>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <div>
+          <small>WORKSPACE / PEOPLE</small>
+          <h1>Employees</h1>
+        </div>
+        <span class="online">● System online</span>
+      </header>
+      <section class="intro">
+        <div>
+          <h2>Employee directory</h2>
+          <p>Manage your organization's employee information in one place.</p>
+        </div>
+        <a class="button" href="create.html">＋ Add employee</a>
+      </section>
+      <section class="stats">
+        <article>
+          <small>Total employees</small><strong id="totalCount">—</strong>
+        </article>
+        <article>
+          <small>Directory status</small
+          ><strong class="green">Up to date</strong>
+        </article>
+        <article>
+          <small>Departments</small><strong id="departmentCount">—</strong>
+        </article>
+      </section>
+      <section class="panel">
+        <div class="panelhead">
+          <div>
+            <h3>All employees</h3>
+            <p>View and manage employee records.</p>
+          </div>
+          <input
+            id="searchInput"
+            placeholder="Search employees..."
+            type="search"
+          />
+        </div>
+        <div id="message" class="message" hidden></div>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th>EMPLOYEE</th>
+                <th>EMAIL</th>
+                <th>PHONE</th>
+                <th>DEPARTMENT</th>
+                <th>DATE ADDED</th>
+                <th>ACTIONS</th>
+              </tr>
+            </thead>
+            <tbody id="employeeRows">
+              <tr>
+                <td colspan="6">Loading records...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="footrow">
+          <span id="resultCount">Loading...</span
+          ><span>PeopleHub Employee Directory</span>
+        </div>
+      </section>
+      <footer>© 2026 PeopleHub · Employee Management System</footer>
+    </main>
+    <script src="assets/app.js"></script>
+  </body>
+</html>
